@@ -156,7 +156,7 @@ nav a:hover{
 
         linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
 
-        url("../img/hero.jpg");
+        url("../img/hero2.png");
 
     background-size:cover;
 
@@ -180,7 +180,7 @@ nav a:hover{
 
 .hero h1{
 
-    font-size:65px;
+    font-size:45px;
 
     margin-bottom:20px;
 
@@ -669,7 +669,7 @@ section{
     scroll-margin-top: 140px;
 }
 #nosotros{
-    scroll-margin-top: 120px;
+    scroll-margin-top: 150px;
 }
 
 #contacto{
