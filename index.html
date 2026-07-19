@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <!-- ==========================================
+         CONFIGURACIÓN GENERAL
+    =========================================== -->
+
+    <!-- Permite utilizar caracteres especiales -->
+    <meta charset="UTF-8">
+
+    <!-- Hace que la página sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Nombre que aparece en la pestaña -->
+    <title>Musical Store</title>
+
+    <!-- Conecta nuestro CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HEADER
+         Contiene el logo y el menú
+    =========================================== -->
+
+    <header>
+
+        <!-- Logo de la tienda -->
+        <div class="logo">
+
+            <img src="img/logo2.png" alt="Logo Musical Store">
+
+        </div>
+
+        <!-- Menú de navegación -->
+        <nav>
+
+            <ul>
+
+                <li><a href="#inicio">Inicio</a></li>
+
+                <li><a href="#productos">Productos</a></li>
+
+                <li><a href="#nosotros">Nosotros</a></li>
+
+                <li><a href="#contacto">Contacto</a></li>
+
+                <li><a href="#buscar">Buscar</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ==========================================
+         HERO
+         Imagen principal de la página
+    =========================================== -->
+
+    <section id="inicio" class="hero">
+
+        <div class="hero-texto">
+
+            <h1>Todo para músicos</h1>
+
+            <p>
+
+                Instrumentos musicales,
+                equipos de audio y accesorios
+                para profesionales y aficionados.
+
+            </p>
+
+            <a href="#productos" class="boton-principal">
+
+                Explorar catálogo
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         BUSCADOR
+    =========================================== -->
+
+    <section class="busqueda">
+
+    <h2 id="buscar">Encuentra el instrumento ideal</h2>
+
+    <input
+        type="text"
+        id="buscador"
+        placeholder="Buscar productos...">
+
+</section>
+
+    <!-- ==========================================
+         CATEGORÍAS
+    =========================================== -->
+
+    <section class="categorias">
+
+        <button class="activo">Todos</button>
+
+        <button>Guitarras</button>
+
+        <button>Teclados</button>
+
+        <button>Micrófonos</button>
+
+        <button>Audio</button>
+
+         <button>Percusion</button>
+    </section>
+
+    <!-- ==========================================
+         PRODUCTOS
+         JavaScript agregará aquí las tarjetas
+    =========================================== -->
+
+ <section class="productos">
+
+    <h2 id="productos">Nuestros Productos</h2>
+
+    <div class="contenedor-productos">
+
+            <!-- Aquí aparecerán los productos -->
+
+        </div>
+
+    </section>
+
+    <!-- ==========================================
+         NOSOTROS
+    =========================================== -->
+
+    <section class="nosotros">
+
+    <h2 id="nosotros">Sobre Nosotros</h2>
+
+        <p>
+
+            Somos una tienda especializada
+            en instrumentos musicales,
+            audio profesional y accesorios.
+
+        </p>
+
+    </section>
+
+    <!-- ==========================================
+         CONTACTO
+    =========================================== -->
+
+    <section class="contacto">
+
+    <h2 id="contacto">Contacto</h2>
+
+        <p>
+
+            WhatsApp:
+            +593 999 856 118
+
+        </p>
+
+        <p>
+
+            Horario:
+            Lunes a Sábado
+            07:00 - 21:00
+
+        </p>
+
+    </section>
+
+    <!-- ==========================================
+         FOOTER
+    =========================================== -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Musical Store
+
+        </p>
+
+    </footer>
+
+    
+<!-- Modal para ampliar imágenes -->
+<div id="modalImagen" class="modal-imagen">
+
+    <span class="cerrar">&times;</span>
+
+    <div class="contenedor-imagen">
+        <img id="imagenGrande" src="" alt="">
+    </div>
+
+</div>
+<!-- Conecta JavaScript -->
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

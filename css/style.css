@@ -1,0 +1,692 @@
+/*==================================================
+                MUSICAL STORE
+                STYLE.CSS
+===================================================*/
+
+/*===========================
+        COLORES
+===========================*/
+
+:root{
+
+    --fondo:#151515;
+
+    --fondo2:#1F1F1F;
+
+    --tarjeta:#2A2A2A;
+
+    --gris:#BDBDBD;
+
+    --blanco:#FFFFFF;
+
+    --verde:#25D366;
+
+    --verdeHover:#1DB954;
+
+}
+
+
+
+/*===========================
+    CONFIGURACIÓN GENERAL
+===========================*/
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+html{
+
+    scroll-behavior:smooth;
+    scroll-padding-top: 90px;
+
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:var(--fondo);
+
+    color:white;
+
+}
+
+img{
+
+    max-width:100%;
+
+    display:block;
+
+}
+
+section{
+
+    padding:90px 8%;
+
+}
+
+
+
+/*===========================
+        HEADER
+===========================*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:90px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 8%;
+
+    background:rgba(20,20,20,.9);
+
+    backdrop-filter:blur(12px);
+
+    z-index:999;
+
+    border-bottom:1px solid #333;
+
+}
+
+.logo img{
+
+    width:180px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+nav a:hover{
+
+    color:var(--verde);
+
+}
+
+
+
+/*===========================
+            HERO
+===========================*/
+
+.hero{
+
+    height:100vh;
+
+    background:
+
+        linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+
+        url("../img/hero.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.hero-texto{
+
+    max-width:750px;
+
+}
+
+.hero h1{
+
+    font-size:65px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    color:var(--gris);
+
+    font-size:22px;
+
+    line-height:1.7;
+
+}
+
+.boton-principal{
+
+    display:inline-block;
+
+    margin-top:40px;
+
+    padding:18px 45px;
+
+    background:var(--verde);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.boton-principal:hover{
+
+    background:var(--verdeHover);
+
+    transform:translateY(-5px);
+
+}
+
+
+
+/*===========================
+        BUSCADOR
+===========================*/
+
+.busqueda{
+
+    text-align:center;
+    padding-bottom:30px;
+}
+
+.busqueda h2{
+
+    font-size:42px;
+
+    margin-bottom:40px;
+
+}
+
+#buscador{
+
+    width:600px;
+
+    max-width:90%;
+
+    padding:18px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:22px;
+
+    background:#252525;
+
+    color:white;
+
+    font-size:18px;
+
+    margin-bottom:40px;
+}
+
+
+
+/*===========================
+        CATEGORÍAS
+===========================*/
+
+.categorias{
+
+   display:flex;
+    justify-content:center;
+    gap:15px;
+    flex-wrap:wrap;
+
+    padding-top:20px;
+    padding-bottom:70px;
+
+}
+
+.categorias button{
+
+    padding:14px 28px;
+
+    border:none;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    background:#303030;
+
+    color:white;
+
+    transition:.3s;
+
+}
+
+.categorias button:hover{
+
+    background:var(--verde);
+
+}
+
+.activo{
+
+    background:var(--verde)!important;
+
+}
+
+
+
+/*===========================
+        PRODUCTOS
+===========================*/
+
+.productos{
+
+    background:var(--fondo2);
+
+}
+
+.productos h2{
+
+    text-align:center;
+
+    font-size:42px;
+
+    margin-bottom:60px;
+
+}
+
+.contenedor-productos{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+
+}
+
+
+
+/*===========================
+        TARJETAS
+===========================*/
+
+.tarjeta{
+
+    background:var(--tarjeta);
+    border-radius:20px;
+    overflow:hidden;
+    transition:.35s;
+    box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+.tarjeta:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.tarjeta img{
+
+    width:100%;
+    height:280px;      /* Todas tendrán la misma altura */
+    object-fit:contain; /* La imagen completa será visible */
+    background:#fff;    /* Fondo blanco para las que no llenen todo el espacio */
+    padding:15px;
+}
+
+.contenido{
+
+    padding:25px;
+
+}
+
+.tarjeta h3{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.precio{
+
+    color:var(--verde);
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    margin-bottom:15px;
+
+}
+
+.stock{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    margin-bottom:20px;
+
+    font-weight:bold;
+
+}
+
+.disponible{
+
+    background:#0E6B35;
+
+}
+
+.ultima-unidad{
+
+    background:#C79200;
+
+    color:black;
+
+}
+
+.agotado{
+
+    background:#C62828;
+
+}
+
+.descripcion{
+
+    color:#D4D4D4;
+
+    line-height:1.6;
+
+    margin-bottom:25px;
+
+}
+
+.btn-whatsapp{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:var(--verde);
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.btn-whatsapp:hover{
+
+    background:var(--verdeHover);
+
+}
+
+
+
+/*===========================
+        NOSOTROS
+===========================*/
+
+.nosotros{
+
+    text-align:center;
+
+}
+
+.nosotros h2{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
+
+.nosotros p{
+
+    max-width:900px;
+
+    margin:auto;
+
+    color:var(--gris);
+
+    line-height:1.8;
+
+}
+
+
+
+/*===========================
+        CONTACTO
+===========================*/
+
+.contacto{
+
+    text-align:center;
+
+    background:var(--fondo2);
+
+}
+
+.contacto h2{
+
+    margin-bottom:30px;
+
+    font-size:42px;
+
+}
+
+.contacto p{
+
+    margin:12px 0;
+
+    color:var(--gris);
+
+}
+
+
+
+/*===========================
+        FOOTER
+===========================*/
+
+footer{
+
+    padding:30px;
+
+    background:#101010;
+
+    text-align:center;
+
+    color:#888;
+
+}
+
+
+
+/*===========================
+        RESPONSIVE
+===========================*/
+
+@media(max-width:900px){
+
+header{
+
+    flex-direction:column;
+
+    height:auto;
+
+    padding:20px;
+
+}
+
+nav ul{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    margin-top:15px;
+
+}
+
+.hero h1{
+
+    font-size:42px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+}
+
+section{
+
+    padding:70px 5%;
+
+}
+
+}
+
+/*=========================================
+    MODAL DE IMAGEN
+=========================================*/
+
+.modal-imagen{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.9);
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+}
+
+.contenedor-imagen{
+    overflow:hidden;
+}
+
+#imagenGrande{
+     width:500px;          /* Ancho fijo */
+    height:500px;         /* Alto fijo */
+    object-fit:contain;   /* Muestra la imagen completa sin deformarla */
+    background:white;     /* Fondo para imágenes con transparencia o espacios */
+    padding:20px;
+    border-radius:15px;
+    transition:transform .3s ease;
+    cursor:zoom-in;
+}
+
+.cerrar{
+    position:absolute;
+    top:20px;
+    right:35px;
+    font-size:50px;
+    color:white;
+    transition: transform .25s ease;
+    cursor: pointer;
+    transform-origin: center center;
+}
+
+.imagen-producto{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.imagen-producto:hover{
+    transform:scale(1.05);
+}
+
+/* Ajustar a donde ir con los clicks */
+#productos{
+    scroll-margin-top: 30px;
+}
+#buscar{
+    scroll-margin-top: 140px;
+}
+#nosotros{
+    scroll-margin-top: 120px;
+}
+
+#contacto{
+    scroll-margin-top: 120px;
+}
+
+/* Cuando solo existe un producto */
+.contenedor-productos.un-solo-producto{
+
+    display: flex;
+    justify-content: center;
+
+}
+
+.contenedor-productos.un-solo-producto .tarjeta{
+
+    width: 360px;
+    max-width: 100%;
+
+}
